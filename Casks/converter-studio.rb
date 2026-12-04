@@ -1,7 +1,7 @@
 # Written by apps/desktop/scripts/package-managers.mjs from the published DMG (release day).
 cask "converter-studio" do
-  version "0.3.0"
-  sha256 "e368f46d5305e3a5bc006e82b4be6e9cc0cde99b8149689cd2bdbef5b4382da2"
+  version "0.4.0"
+  sha256 "b5d8fea0a43d3e9926f2c1b57129cb44eefb9e34216809c1cc4e8cba5002d516"
 
   url "https://converter.studio/downloads/desktop/#{version}/Converter-Studio-#{version}-mac-universal.dmg"
   name "Converter Studio"
